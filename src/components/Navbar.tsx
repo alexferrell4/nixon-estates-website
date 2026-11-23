@@ -65,7 +65,7 @@ const Navbar = () => {
             onClick={goToSection("contact")}
             className="flex items-center gap-1.5 bg-primary-foreground hover:bg-primary-foreground/90 text-primary text-[11px] font-heading tracking-wider uppercase px-3 py-1.5 rounded-lg transition-colors whitespace-nowrap"
           >
-            Apply For Leasing
+            Schedule a Tour
           </a>
           <a
             href="https://nixon-signature-estates-portal.vercel.app/"
@@ -127,7 +127,7 @@ const Navbar = () => {
             }}
             className="flex items-center justify-center gap-1.5 bg-primary-foreground hover:bg-primary-foreground/90 text-primary text-xs font-heading tracking-wider uppercase px-4 py-2.5 rounded-lg transition-colors mt-2"
           >
-            Apply For Leasing Today
+            Schedule a Tour
           </a>
           <a
             href="https://nixon-signature-estates-portal.vercel.app/"

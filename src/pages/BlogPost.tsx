@@ -196,7 +196,7 @@ const BlogPost = () => {
                 onClick={goToSection("contact")}
                 className="inline-flex items-center gap-2 bg-accent hover:bg-accent/90 text-nixon-dark font-heading text-sm tracking-wider uppercase px-8 py-4 rounded-lg transition-colors"
               >
-                Apply For Leasing Today
+                Schedule a Tour
                 <ArrowRight className="h-4 w-4" />
               </a>
               <Link
