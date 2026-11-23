@@ -1,15 +1,15 @@
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
-import modelBedroom from "@/assets/demo/model-bedroom.jpg";
-import modelKitchenette from "@/assets/demo/model-kitchenette.jpg";
-import modelBathroom from "@/assets/demo/model-bathroom.jpg";
-import constructionExterior from "@/assets/demo/construction-exterior.jpg";
+import suiteBedroom from "@/assets/model-suites/suite-7926.jpg";
+import suiteKitchenette from "@/assets/model-suites/suite-7948.jpg";
+import suiteBathroom from "@/assets/model-suites/suite-7929.jpg";
+import suiteLiving from "@/assets/model-suites/suite-7945.jpg";
 
 const previewImages = [
-  { src: modelBedroom, alt: "Furnished model suite bedroom", label: "Bedroom Suite" },
-  { src: modelKitchenette, alt: "Private in-suite kitchenette", label: "Kitchenette" },
-  { src: modelBathroom, alt: "Accessible model suite bathroom", label: "Bathroom" },
-  { src: constructionExterior, alt: "Construction progress on the building exterior", label: "Construction Progress" },
+  { src: suiteBedroom, alt: "Model suite with two single beds and green throws", label: "Bedroom Suite" },
+  { src: suiteKitchenette, alt: "Private in-suite kitchenette with white cabinets", label: "Kitchenette" },
+  { src: suiteBathroom, alt: "Model suite bathroom with walk-in shower", label: "Bathroom" },
+  { src: suiteLiving, alt: "Black-and-white model suite with chandelier", label: "Three Model Suites" },
 ];
 
 const DemoRoomsPreviewSection = () => {
@@ -21,8 +21,8 @@ const DemoRoomsPreviewSection = () => {
           <h2 className="heading-section text-foreground mb-6">Step Inside a Model Suite</h2>
           <div className="gold-divider mb-8" />
           <p className="text-body-lg text-muted-foreground max-w-2xl mx-auto">
-            Real photos from our furnished model suite and current construction progress —
-            no stock photos, just what you'll actually find at Nixon Signature Estates.
+            Real photos and video from our three furnished model suites — no stock photos, just
+            what you'll actually find at Nixon Signature Estates.
           </p>
         </div>
 
