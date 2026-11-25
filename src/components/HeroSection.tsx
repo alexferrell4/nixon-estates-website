@@ -3,21 +3,21 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useSectionLink } from "@/hooks/use-section-link";
 import buildingRendering from "@/assets/demo/building-rendering.jpg";
 import constructionExterior from "@/assets/demo/construction-exterior.jpg";
-import modelBedroom from "@/assets/demo/model-bedroom.jpg";
-import modelKitchenette from "@/assets/demo/model-kitchenette.jpg";
-import modelKitchenetteDetail from "@/assets/demo/model-kitchenette-detail.jpg";
-import modelBathroom from "@/assets/demo/model-bathroom.jpg";
-import receptionArea from "@/assets/demo/reception-area.jpg";
+import suiteOneBeds from "@/assets/model-suites/suite-7926.jpg";
+import suiteTwoBed from "@/assets/model-suites/suite-7936.jpg";
+import suiteThreeBed from "@/assets/model-suites/suite-7945.jpg";
+import suiteKitchenette from "@/assets/model-suites/suite-7948.jpg";
+import suiteSideboard from "@/assets/model-suites/suite-7939.jpg";
 import nixonEmblem from "@/assets/nixon-n-emblem.png";
 
 const slides = [
   { src: buildingRendering, alt: "Nixon Signature Estates building exterior" },
   { src: constructionExterior, alt: "Nixon Signature Estates building — current construction progress" },
-  { src: modelBedroom, alt: "Furnished model suite bedroom" },
-  { src: modelKitchenette, alt: "Private in-suite kitchenette" },
-  { src: modelBathroom, alt: "Accessible model suite bathroom" },
-  { src: modelKitchenetteDetail, alt: "Model suite kitchenette sink and cooktop detail" },
-  { src: receptionArea, alt: "Nixon Signature Estates reception area" },
+  { src: suiteOneBeds, alt: "Model suite with two single beds, green throws, and a checkered rug" },
+  { src: suiteThreeBed, alt: "Model suite bed with white bedding beneath a chandelier" },
+  { src: suiteTwoBed, alt: "Model suite bed dressed in soft green linens beneath abstract art" },
+  { src: suiteKitchenette, alt: "Private in-suite kitchenette with white cabinets and microwave" },
+  { src: suiteSideboard, alt: "Model suite with a green sideboard, orchids, and abstract art" },
 ];
 
 const HeroSection = () => {
