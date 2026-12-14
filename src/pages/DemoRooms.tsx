@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { useSectionLink } from "@/hooks/use-section-link";
+import EmailGate from "@/components/EmailGate";
 
 import suite7926 from "@/assets/model-suites/suite-7926.jpg";
 import suite7927 from "@/assets/model-suites/suite-7927.jpg";
@@ -110,6 +111,8 @@ const groups: GalleryGroup[] = [
   },
 ];
 
+const previewPhotos = groups.flatMap((g) => g.items).filter((item) => item.type === "image").slice(0, 8);
+
 const DemoRooms = () => {
   const [lightbox, setLightbox] = useState<GalleryItem | null>(null);
   const goToSection = useSectionLink();
@@ -141,7 +144,21 @@ const DemoRooms = () => {
         </div>
       </section>
 
-      {/* Gallery groups */}
+      {/* Gallery groups (unlocked by subscribing) */}
+      <EmailGate
+        source="demo-rooms"
+        title="See Every Model Suite"
+        description="Subscribe to Nixon Signature Estates updates to unlock all three model suites, with photos and video walkthroughs."
+        preview={
+          <section className="section-padding bg-background">
+            <div className="max-w-7xl mx-auto grid gap-4 md:gap-6 grid-cols-2 md:grid-cols-4">
+              {previewPhotos.map((item) => (
+                <img key={item.src} src={item.src} alt="" className="w-full aspect-[3/4] object-cover rounded-xl" />
+              ))}
+            </div>
+          </section>
+        }
+      >
       {groups.map((group, i) => (
         <section
           key={group.id}
@@ -182,6 +199,7 @@ const DemoRooms = () => {
           </div>
         </section>
       ))}
+      </EmailGate>
 
       {/* Bottom CTA */}
       <section className="section-padding bg-primary">

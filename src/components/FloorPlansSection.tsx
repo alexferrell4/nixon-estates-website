@@ -1,6 +1,7 @@
 import { useState } from "react";
 import firstFloor from "@/assets/first-floor.jpg";
 import secondThirdFloor from "@/assets/second-third-floor.jpg";
+import EmailGate from "@/components/EmailGate";
 
 const FloorPlansSection = () => {
   const [activeFloor, setActiveFloor] = useState<"first" | "upper">("first");
@@ -14,6 +15,16 @@ const FloorPlansSection = () => {
           <div className="gold-divider mb-8" />
         </div>
 
+        <EmailGate
+          source="floor-plans"
+          title="View the Floor Plans"
+          description="Subscribe to Nixon Signature Estates updates to see the full layout of every floor."
+          preview={
+            <div className="bg-card rounded-xl p-6 md:p-10">
+              <img src={firstFloor} alt="" className="w-full max-w-4xl mx-auto" />
+            </div>
+          }
+        >
         <div className="flex justify-center gap-4 mb-10">
           <button
             onClick={() => setActiveFloor("first")}
@@ -50,6 +61,7 @@ const FloorPlansSection = () => {
               : "Second & Third Floors — Private bedrooms with bathrooms, balconies, elevator access"}
           </p>
         </div>
+        </EmailGate>
       </div>
     </section>
   );
